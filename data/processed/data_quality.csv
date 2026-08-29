@@ -1,0 +1,10 @@
+﻿Metric,Count,Rate,Treatment
+Raw rows,541909,1.0,Source row count
+Missing CustomerID,135080,0.249266943342886,Excluded from customer-level analysis
+Missing description,1454,0.002683107311375157,Excluded from merchandise analysis
+Cancellation rows,9288,0.017139409015166755,Retained for net-revenue and return-rate calculations
+Non-positive quantity,10624,0.019604767590130447,Treated as cancellations/returns or invalid rows
+Non-positive unit price,2517,0.0046446912673530055,Excluded from revenue analysis
+Commercial valid rows,539392,0.995355308732647,"Used for company-level sales, market, and product analysis"
+Positive sales rows,530104,0.9782158997174802,Used for order and revenue analysis
+Identified positive sales rows,397884,0.7342265952401602,"Used for RFM, cohort, and repeat-purchase analysis"

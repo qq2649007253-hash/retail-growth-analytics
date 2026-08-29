@@ -1,0 +1,7 @@
+data/raw/
+data/*.db
+data/*.db-journal
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "dataset_page": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_rows": 541909,
+  "commercial_rows": 539392,
+  "identified_rows": 406789,
+  "positive_sales_rows": 530104,
+  "identified_positive_sales_rows": 397884,
+  "date_start": "2010-12-01",
+  "date_end": "2011-12-09",
+  "gross_revenue": 10666684.544,
+  "return_value": 896812.49,
+  "net_revenue": 9769872.054,
+  "orders": 19960,
+  "customers": 4338,
+  "units_sold": 5588376,
+  "net_aov": 489.47254779559114,
+  "repeat_customer_rate": 0.6558321807284463,
+  "return_value_rate": 0.08407603002607368,
+  "cancellation_order_rate": 0.1612035636241385
+}
